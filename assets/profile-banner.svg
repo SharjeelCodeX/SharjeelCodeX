@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Sharjeel Faisal — Cloud Engineering, DevOps and Automation</title>
+  <desc id="desc">A dark midnight navy banner with teal and cyan accents, subtle grid lines and a connected cloud infrastructure illustration.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#071426"/>
+      <stop offset="0.58" stop-color="#0A2032"/>
+      <stop offset="1" stop-color="#092B36"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientTransform="translate(930 60) rotate(90) scale(255 320)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#13B8A6" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#13B8A6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientTransform="translate(1100 300) rotate(90) scale(190 260)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#43C7F4" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#43C7F4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#20D3BE"/>
+      <stop offset="1" stop-color="#63D7F5"/>
+    </linearGradient>
+    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse">
+      <path d="M38 0H0V38" fill="none" stroke="#A5D8E7" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="340" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="340" rx="24" fill="url(#grid)"/>
+  <rect width="1200" height="340" rx="24" fill="url(#glowA)"/>
+  <rect width="1200" height="340" rx="24" fill="url(#glowB)"/>
+
+  <path d="M0 286H1200" stroke="#8ADDE8" stroke-opacity=".09"/>
+  <path d="M0 24H1200" stroke="#8ADDE8" stroke-opacity=".06"/>
+  <rect x="62" y="65" width="5" height="188" rx="2.5" fill="url(#accent)"/>
+
+  <text x="94" y="119" fill="#EAF7FB" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="43" font-weight="700" letter-spacing="1.1">SHARJEEL FAISAL</text>
+  <text x="96" y="163" fill="#9FE9E1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="3.2">CLOUD ENGINEERING  /  DEVOPS</text>
+  <text x="96" y="204" fill="#C3D5E1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="18" font-weight="400">Building reliable systems through code, cloud and automation.</text>
+
+  <rect x="96" y="235" width="156" height="34" rx="17" fill="#0E3440" stroke="#2CCDBB" stroke-opacity=".55"/>
+  <circle cx="114" cy="252" r="4" fill="#37D7C2"/>
+  <text x="128" y="257" fill="#D4F7F2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.1">BUILD</text>
+  <rect x="264" y="235" width="156" height="34" rx="17" fill="#0E3440" stroke="#2CCDBB" stroke-opacity=".4"/>
+  <circle cx="282" cy="252" r="4" fill="#4CBFE8"/>
+  <text x="296" y="257" fill="#D4F7F2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.1">AUTOMATE</text>
+  <rect x="432" y="235" width="156" height="34" rx="17" fill="#0E3440" stroke="#2CCDBB" stroke-opacity=".3"/>
+  <circle cx="450" cy="252" r="4" fill="#7CCBF3"/>
+  <text x="464" y="257" fill="#D4F7F2" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.1">SECURE</text>
+
+  <!-- Abstract infrastructure network -->
+  <g fill="none" stroke="url(#accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".8">
+    <path d="M806 170H876L918 128H1003"/>
+    <path d="M876 170L918 212H1003"/>
+    <path d="M918 128V212" stroke-opacity=".45"/>
+    <path d="M1003 128H1060L1093 95" stroke-opacity=".65"/>
+    <path d="M1003 212H1060L1093 245" stroke-opacity=".65"/>
+  </g>
+  <g fill="#0B2B3A" stroke="#35CDBB" stroke-width="2">
+    <rect x="780" y="148" width="52" height="44" rx="11"/>
+    <rect x="994" y="106" width="58" height="44" rx="11"/>
+    <rect x="994" y="190" width="58" height="44" rx="11"/>
+    <circle cx="1097" cy="91" r="15" fill="#0D3542"/>
+    <circle cx="1097" cy="249" r="15" fill="#0D3542"/>
+  </g>
+  <g fill="none" stroke="#B5F5EC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M793 175h26M806 162v26M1009 120h28v16h-28zM1009 204h28v16h-28z"/>
+    <path d="M1089 91h16M1097 83v16M1089 249h16M1097 241v16"/>
+  </g>
+  <circle cx="918" cy="128" r="4" fill="#63D7F5" filter="url(#softGlow)"/>
+  <circle cx="918" cy="212" r="4" fill="#20D3BE" filter="url(#softGlow)"/>
+  <circle cx="876" cy="170" r="4" fill="#D8FBF6"/>
+
+  <text x="806" y="292" fill="#8FAFBD" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="11" letter-spacing="2.8">CODE  ·  CLOUD  ·  CONTINUOUS IMPROVEMENT</text>
+</svg>
